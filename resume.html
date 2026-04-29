@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume &mdash; Mike Jarrett</title>
+  <meta name="description" content="Resume of Mike Jarrett, data scientist and analyst based in Vancouver, BC.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .resume-header {
+      padding: 4rem 0 2.5rem;
+    }
+
+    .resume-header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--accent);
+      margin-bottom: 0.4rem;
+    }
+
+    .resume-header .subtitle {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+
+    .resume-header .contact {
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      font-size: 0.85rem;
+    }
+
+    .resume-header .contact a {
+      color: var(--muted);
+    }
+
+    .resume-header .contact a:hover {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .resume-section {
+      padding: 2rem 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .resume-section h2 {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+    }
+
+    .job + .job {
+      margin-top: 2rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 0.2rem;
+      gap: 1rem;
+    }
+
+    .job-header h3 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .job-header .dates {
+      font-size: 0.8rem;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .job .org {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .job ul {
+      padding-left: 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .job ul li {
+      font-size: 0.875rem;
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .edu-item + .edu-item {
+      margin-top: 1.25rem;
+    }
+
+    .edu-item .edu-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+    }
+
+    .edu-item h3 {
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    .edu-item .dates {
+      font-size: 0.8rem;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .edu-item .org {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 0.25rem;
+    }
+
+    .edu-item .thesis {
+      font-size: 0.825rem;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    .skills-table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+
+    .skills-table td {
+      padding: 0.45rem 0;
+      font-size: 0.875rem;
+      vertical-align: top;
+    }
+
+    .skills-table td:first-child {
+      font-weight: 600;
+      white-space: nowrap;
+      padding-right: 2rem;
+      width: 1%;
+      color: var(--text);
+    }
+
+    .skills-table td:last-child {
+      color: var(--muted);
+    }
+
+    .skills-table tr + tr td {
+      border-top: 1px solid var(--border);
+    }
+
+    .pub-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .pub {
+      font-size: 0.875rem;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    .pub .pub-title {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .pub .pub-venue {
+      font-style: italic;
+    }
+
+    .scholar-link {
+      margin-top: 1.25rem;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="container">
+      <a href="/" class="name">Mike Jarrett</a>
+      <ul>
+        <li><a href="/#about">About</a></li>
+        <li><a href="/#links">Links</a></li>
+        <li><a href="https://notes.mikejarrett.ca">Blog</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container">
+
+      <header class="resume-header">
+        <h1>Mike Jarrett</h1>
+        <p class="subtitle">Vancouver, BC</p>
+        <div class="contact">
+          <a href="mailto:mike@mikejarrett.ca">mike@mikejarrett.ca</a>
+          <a href="https://bsky.app/profile/mike.raccoon.bike">@mike.raccoon.bike</a>
+          <a href="https://github.com/mjarrett">github.com/mjarrett</a>
+          <a href="https://scholar.google.com/citations?hl=en&user=a22tkAsAAAAJ">Google Scholar</a>
+        </div>
+      </header>
+
+      <section class="resume-section">
+        <h2>Employment</h2>
+
+        <div class="job">
+          <div class="job-header">
+            <h3>Lead, Data Services</h3>
+            <span class="dates">2023 &ndash; Present</span>
+          </div>
+          <p class="org">Population Data BC &mdash; UBC, Vancouver</p>
+          <ul>
+            <li>Leads data management at Population Data BC, managing a team of 8 programmers and data scientists responsible for intake, processing, and provisioning of PopData's health data holdings.</li>
+            <li>Sets strategic direction for data management and implements initiatives to improve efficiency, accuracy, and security. Member of PopData's leadership team.</li>
+            <li>Led transition of data provisioning system to support Parquet-based file formats in response to stakeholder needs.</li>
+            <li>Implemented an internal project management system (OpenProject) and led cross-unit initiatives to meet data delivery commitments to external partners.</li>
+            <li>Collaborates with academic researchers and public sector data providers across Canada.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <h3>Programmer / Analyst</h3>
+            <span class="dates">2018 &ndash; 2023</span>
+          </div>
+          <p class="org">Population Data BC &mdash; UBC, Vancouver</p>
+          <ul>
+            <li>Principal linkage analyst, responsible for record linkage across dozens of sensitive health databases.</li>
+            <li>Implemented novel linkage techniques including probabilistic matching on encrypted records and parallel processing.</li>
+            <li>Collaborated on an inter-provincial initiative to design and implement a Common Data Model for federated analysis of provincial health data.</li>
+            <li>Initiated adoption of Frictionless Data Package standard for internal data management.</li>
+            <li>Developed and maintained custom software in Python, C++, and Bash for complex data management tasks.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <h3>MRI Data Analyst</h3>
+            <span class="dates">2012 &ndash; 2018</span>
+          </div>
+          <p class="org">UBC MRI Research Centre, Vancouver</p>
+          <ul>
+            <li>Designed data analysis pipelines for MRI research studies using Python, Matlab, R, and medical imaging tools.</li>
+            <li>Led data analysis for published quantitative MRI studies of concussion, multiple sclerosis, and osteoarthritis.</li>
+            <li>Built researcher tools including a GUI for marking MRI scans and an HTML front end for an image database.</li>
+            <li>Led adoption of Git and GitHub for reproducible analysis; trained trainees, staff, and faculty.</li>
+            <li>Collaborated with imaging scientists, MRI technologists, and medical researchers to develop and implement novel MRI techniques.</li>
+          </ul>
+        </div>
+
+      </section>
+
+      <section class="resume-section">
+        <h2>Education</h2>
+
+        <div class="edu-item">
+          <div class="edu-header">
+            <h3>M.Sc. Physics</h3>
+            <span class="dates">2008 &ndash; 2011</span>
+          </div>
+          <p class="org">University of Victoria, Victoria BC</p>
+          <p class="thesis">Thesis: Prospects for the measurement of the Higgs CP structure at ATLAS in H &rarr; 4l decays</p>
+        </div>
+
+        <div class="edu-item">
+          <div class="edu-header">
+            <h3>B.Sc. (Hons) Physics</h3>
+            <span class="dates">2003 &ndash; 2007</span>
+          </div>
+          <p class="org">University of Guelph, Guelph ON</p>
+        </div>
+
+      </section>
+
+      <section class="resume-section">
+        <h2>Skills</h2>
+        <table class="skills-table">
+          <tbody>
+            <tr>
+              <td>Python</td>
+              <td>10+ years &mdash; data pipelines, scientific stack, custom package development</td>
+            </tr>
+            <tr>
+              <td>Data Management</td>
+              <td>TB-scale repositories, record linkage, reproducibility, common data models</td>
+            </tr>
+            <tr>
+              <td>Linux &amp; Shell</td>
+              <td>10+ years &mdash; Bash, job automation, system administration, cloud environments</td>
+            </tr>
+            <tr>
+              <td>Databases</td>
+              <td>SQL, SQLAlchemy, Django ORM; relational database design and administration</td>
+            </tr>
+            <tr>
+              <td>Machine Learning</td>
+              <td>Probabilistic record linkage, medical image analysis</td>
+            </tr>
+            <tr>
+              <td>Web &amp; Visualization</td>
+              <td>Django, Plotly Dash, HTML/CSS; interactive data visualization</td>
+            </tr>
+            <tr>
+              <td>Other Languages</td>
+              <td>R, C++, SAS, Matlab, SPSS</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="resume-section">
+        <h2>Selected Publications</h2>
+        <div class="pub-list">
+
+          <div class="pub">
+            <span class="pub-title">Myelin water fraction is transiently reduced after a single mild traumatic brain injury &mdash; a prospective cohort study in collegiate hockey players.</span>
+            Wright AD, <strong>Jarrett M</strong>, Vavasour I, Shahinfard E, Kolind S, van Donkelaar P, Taunton J, Li D, Rauscher A.
+            <span class="pub-venue">PLOS ONE</span> 11(2), 2016.
+          </div>
+
+          <div class="pub">
+            <span class="pub-title">A prospective pilot investigation of brain volume, white matter hyperintensities, and hemorrhagic lesions after mild traumatic brain injury.</span>
+            <strong>Jarrett M</strong>, Tam R, Hernández-Torres E, Martin N, Perera W, Zhao Y, Shahinfard E, Dadachanji S, Taunton J, Li DKB, Rauscher A.
+            <span class="pub-venue">Frontiers in Neurology</span> 7, 2016.
+          </div>
+
+          <div class="pub">
+            <span class="pub-title">Evaluating PPRL vs. clear text linkage with real-world data.</span>
+            <strong>Jarrett M</strong>, Hills B, Zhao Y, Brown A, Randall S, Boyd J, Ferrante A, McGrail K.
+            <span class="pub-venue">International Journal of Population Data Science</span> 5(5), 2020.
+          </div>
+
+          <div class="pub">
+            <span class="pub-title">Cartilage recovery in runners with and without knee osteoarthritis: a pilot study.</span>
+            Esculier J-F, <strong>Jarrett M</strong>, Krowchuk NM, Rauscher A, Wiggermann V, Taunton JE, Wilson DR, Gatti AA, Hunt MA.
+            <span class="pub-venue">The Knee</span> 26(5), 2019.
+          </div>
+
+          <div class="pub">
+            <span class="pub-title">Cerebrovascular reactivity following spinal cord injury.</span>
+            Weber AM, Nightingale TE, <strong>Jarrett M</strong>, Lee AHX, Campbell OL, Walter M, Lucas SJE, Phillips A, Rauscher A, Krassioukov AV.
+            <span class="pub-venue">Topics in Spinal Cord Injury Rehabilitation</span> 30(2), 2024.
+          </div>
+
+        </div>
+        <p class="scholar-link">Full list on <a href="https://scholar.google.com/citations?hl=en&user=a22tkAsAAAAJ">Google Scholar</a>.</p>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Mike Jarrett &middot; Vancouver, BC</p>
+    </div>
+  </footer>
+
+</body>
+</html>
